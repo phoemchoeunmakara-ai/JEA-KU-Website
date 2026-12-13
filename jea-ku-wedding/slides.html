@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JEA KU ជាគូ — Khmer Wedding Slides</title>
+  <link rel="icon" type="image/png" href="images/brand/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Moul&family=Kantumruy+Pro:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/slides.css">
+</head>
+<body>
+
+  <!-- Top bar -->
+  <header class="bar">
+    <a class="brand" href="index.html" title="Back to the JEA KU website"><img src="images/brand/logo.png" alt=""> JEA KU ជាគូ</a>
+    <span class="count" id="count">1 / 12</span>
+    <div class="tools">
+      <button class="icon" id="menuBtn" aria-label="All ceremonies" title="All ceremonies">
+        <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <button class="icon" id="fullBtn" aria-label="Full screen" title="Full screen (F)">
+        <svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Slides are built by js/main.js from js/data.js -->
+  <main class="deck" id="deck" tabindex="0" aria-label="Slides"></main>
+
+  <!-- Bottom navigation -->
+  <nav class="nav" aria-label="Slide navigation">
+    <button class="arrow" id="prev" aria-label="Previous slide (up)">
+      <svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg>
+    </button>
+    <div class="dots" id="dots"></div>
+    <button class="arrow" id="next" aria-label="Next slide (down)">
+      <svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg>
+    </button>
+  </nav>
+
+  <!-- Ceremony index (menu) -->
+  <div class="menu" id="menu" hidden>
+    <div class="menu-box">
+      <div class="menu-head">
+        <h2>ពិធីទាំងអស់ <small>All ceremonies</small></h2>
+        <button class="icon" id="menuClose" aria-label="Close">
+          <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <ol class="menu-list" id="menuList"></ol>
+    </div>
+  </div>
+
+  <!-- Photo viewer -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="icon lb-close" id="lbClose" aria-label="Close photo">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <button class="arrow lb-prev" id="lbPrev" aria-label="Previous photo">
+      <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <img id="lbImg" alt="">
+    <button class="arrow lb-next" id="lbNext" aria-label="Next photo">
+      <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+    <p class="lb-cap" id="lbCap"></p>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/slides.js"></script>
+</body>
+</html>
